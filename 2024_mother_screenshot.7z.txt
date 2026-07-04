@@ -1,0 +1,60 @@
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+1 file, 7758691 bytes (7577 KiB)
+
+Listing archive: /mnt/sda1/tmp/zip/2024_mother_screenshot.7z.001
+
+--
+Path = /mnt/sda1/tmp/zip/2024_mother_screenshot.7z.001
+Type = Split
+Physical Size = 7758691
+Volumes = 1
+Total Physical Size = 7758691
+----
+Path = 2024_mother_screenshot.7z
+Size = 7758691
+--
+Path = 2024_mother_screenshot.7z
+Type = 7z
+Physical Size = 7758691
+Headers Size = 822
+Method = LZMA2:23
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 13:22:54 D....            0            0  2024_mother_screenshot
+2026-07-03 13:08:16 ....A       116368      7757869  2024_mother_screenshot/1753659304355.jpeg
+2023-11-23 12:34:27 ....A       100828               2024_mother_screenshot/Screenshot_20231123-203427.png
+2023-12-12 13:57:15 ....A      1063287               2024_mother_screenshot/Screenshot_20231212-215714.png
+2023-12-23 01:03:14 ....A       189654               2024_mother_screenshot/Screenshot_20231223-090313.png
+2024-01-13 14:32:36 ....A        85936               2024_mother_screenshot/Screenshot_20240113-223236.png
+2024-03-29 04:59:54 ....A       351375               2024_mother_screenshot/Screenshot_20240329-125954.png
+2024-04-22 14:12:43 ....A       162256               2024_mother_screenshot/Screenshot_20240422-221243.png
+2024-04-22 23:10:59 ....A       106774               2024_mother_screenshot/Screenshot_20240423-071059.png
+2024-04-26 09:02:18 ....A       129167               2024_mother_screenshot/Screenshot_20240426-170218.png
+2024-04-26 09:04:16 ....A       131051               2024_mother_screenshot/Screenshot_20240426-170416.png
+2024-07-13 09:52:56 ....A       123768               2024_mother_screenshot/Screenshot_20240713-175256.png
+2024-09-15 04:27:51 ....A       152067               2024_mother_screenshot/Screenshot_20240915-122751.png
+2024-09-18 12:05:34 ....A        98285               2024_mother_screenshot/Screenshot_20240918-200534.png
+2024-10-27 04:34:29 ....A       211567               2024_mother_screenshot/Screenshot_20241027-123429.png
+2024-10-28 12:12:46 ....A       305719               2024_mother_screenshot/Screenshot_20241028-201246.png
+2024-10-28 12:13:56 ....A       268663               2024_mother_screenshot/Screenshot_20241028-201356.png
+2024-10-28 12:32:44 ....A       630633               2024_mother_screenshot/Screenshot_20241028-203243.png
+2024-11-02 06:17:53 ....A       343000               2024_mother_screenshot/Screenshot_20241102-141752.png
+2024-11-03 11:11:08 ....A       404344               2024_mother_screenshot/Screenshot_20241103-191108.png
+2024-11-12 10:43:15 ....A       227096               2024_mother_screenshot/Screenshot_20241112-184315.png
+2025-03-14 04:23:18 ....A       731123               2024_mother_screenshot/Screenshot_20250314-122318.png
+2025-03-17 00:03:04 ....A       905376               2024_mother_screenshot/Screenshot_20250317-080304.png
+2025-06-08 12:13:01 ....A       224207               2024_mother_screenshot/Screenshot_20250608-201300.png
+2025-06-08 13:23:40 ....A       169339               2024_mother_screenshot/Screenshot_20250608-212339.png
+2025-09-06 13:15:05 ....A        82280               2024_mother_screenshot/Screenshot_20250906-211435~2.png
+2025-11-01 13:34:41 ....A       210990               2024_mother_screenshot/Screenshot_20251101-213441.png
+2025-11-01 13:34:58 ....A       174309               2024_mother_screenshot/Screenshot_20251101-213458.png
+2026-06-10 09:37:11 ....A       347885               2024_mother_screenshot/Screenshot_20260610-173711.png
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 13:22:54            8047347      7757869  28 files, 1 folders
